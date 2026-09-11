@@ -6,10 +6,10 @@
 
 ## About Me
 
-- 사용자 경험과 개발 생산성을 함께 고려하는 프론트엔드 개발자입니다.
-- React, TypeScript, Next.js 기반의 웹 애플리케이션 개발에 관심이 많습니다.
-- 클린 코드, 컴포넌트 설계, 상태 관리, API 연동 구조를 중시합니다.
-- 문제를 발견하면 원인을 분석하고, 유지보수 가능한 방식으로 해결하는 개발을 지향합니다.
+- React / Next.js 기반 서비스에서 사용자 흐름과 변경 범위를 고려해 페이지와 컴포넌트 구조를 설계합니다.
+- 성능 측정 도구(Lighthouse / Bundle Analyzer)와 브러우저 지표(DOM 노드 / CLS / TBT)를 활용해 렌더링 병목을 분석하고 개선한 경험이 있습니다.
+- 동적 콘텐츠가 많은 긴 페이지에 가상 스크롤(react-virtuoso)을 적용하고 렌더링 데이터와 컴포넌트 생성 시점을 분리해 화면 성능과 탐색 기능을 함께 개선한 경험이 있습니다.
+- 브러우저 자동화 테스트(Playwright)와 배포 전 검증 환경(CI)을 구축해 핵심 사용자 흐름을 보호합니다.
 
 ## Tech Stack
 
@@ -54,8 +54,4 @@
 - 성능 최적화와 사용자 경험 개선
 - 테스트 코드 작성과 유지보수가 쉬운 코드 설계
 
-## GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=jihwan2001&show_icons=true&theme=default)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jihwan2001&layout=compact)
